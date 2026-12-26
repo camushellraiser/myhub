@@ -1,5 +1,5 @@
 "use strict";
-const VERSION="20261218-1";
+const VERSION="20261226-1";
 const PREFIX="myhub-shell-";
 const CACHE=PREFIX+VERSION;
 const scope=new URL(self.registration.scope);
