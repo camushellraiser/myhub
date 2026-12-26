@@ -6,3 +6,9 @@
 .update-meta{display:flex;align-items:center;justify-content:center;gap:7px 12px;flex-wrap:wrap;font-size:11px;color:var(--muted);text-align:center;padding:0 0 15px}
 .update-meta button{border:0;padding:8px 6px;color:var(--accent);background:transparent;font-size:11px;font-weight:600;border-radius:7px}.update-meta button:disabled{opacity:.5}
 #update-status:empty{display:none}
+
+/* Preserve original artwork at the existing uniform tile size. */
+.app-icon--original{background:transparent;overflow:hidden;box-shadow:0 4px 10px #17243a13}
+.app-icon--original svg{display:none}
+.app-icon img{width:100%;height:100%;object-fit:contain;border-radius:inherit}
+.app-icon img[hidden]{display:none}
